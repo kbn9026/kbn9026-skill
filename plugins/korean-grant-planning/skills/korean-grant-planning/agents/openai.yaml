@@ -1,0 +1,4 @@
+interface:
+  display_name: "한국 지원사업 기획과 작성"
+  short_description: "Drive·메일·로컬 증빙을 모아 지원 과제를 기획하고 지원서 초안을 작성합니다"
+  default_prompt: "$korean-grant-planning으로 관련 Drive·메일·로컬 자료를 찾아 분석하고, 이 공고에 지원할 과제 방향부터 비교해줘."

@@ -1,0 +1,20 @@
+{
+  "name": "kbn9026-skill",
+  "interface": {
+    "displayName": "kbn9026 Skills"
+  },
+  "plugins": [
+    {
+      "name": "korean-grant-planning",
+      "source": {
+        "source": "local",
+        "path": "./plugins/korean-grant-planning"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

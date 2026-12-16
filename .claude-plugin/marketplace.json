@@ -1,0 +1,14 @@
+{
+  "name": "kbn9026-skill",
+  "owner": {
+    "name": "kbn9026"
+  },
+  "description": "Codex와 Claude Code에서 쓰는 업무 스킬 모음",
+  "plugins": [
+    {
+      "name": "korean-grant-planning",
+      "source": "./plugins/korean-grant-planning",
+      "description": "한국 지원사업 공고와 회사 증빙을 대조하고, 자격 브리핑·과제 비교·지정 양식 초안을 작성하는 스킬"
+    }
+  ]
+}
